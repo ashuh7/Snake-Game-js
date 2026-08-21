@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.vscode/
+.idea/
+
+# Node (in case you add tooling later - live-server, parcel, etc.)
+node_modules/
+npm-debug.log
